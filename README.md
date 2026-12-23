@@ -1,6 +1,6 @@
 <!-- 1. HERO BANNER -->
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/d377dc31-69a3-46b1-9ea4-4fea26cb091b" alt="Dipendra Kumar Sah Banner" width="100%" />
+  <img src="https://github.com/user-attachments/assets/d377dc31-69a3-46b1-9ea4-4fea26cb091b" alt="Dipendra Kumar Sah Banner" width="50%" />
 </p>
 
 <h1 align="center">Hi there, I'm Dipendra Kumar Sah 👋</h1>
