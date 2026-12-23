@@ -6,7 +6,7 @@
 <h1 align="center">Hi there, I'm Dipendra Kumar Sah 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Full-Stack+%26+Mobile+App+Developer;Python+%7C+Java+%7C+Flutter+%7C+Dart+%7C+Kotlin+%7C+React+%7C+JavaScript+%7C+HTML+%7C+CSS;Building+Scalable+APIs+with+NestJS+%26+Node.js;BSc+(Hons)+Computing+%40+Coventry+University" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Full-Stack+%26+Mobile+App+Developer;Flutter+%7C+Dart+%7C+Kotlin+%7C+Java+%7C+Python;React+%7C+JavaScript+%7C+HTML+%7C+CSS;Building+Scalable+APIs+with+NestJS+%26+Node.js;BSc+(Hons)+Computing+%40+Coventry+University" alt="Typing SVG" />
 </p>
 
 <!-- 2. SOCIAL & CONTACT BADGES -->
@@ -59,11 +59,15 @@ I'm a **BSc (Hons) Computing undergraduate** at Softwarica College of IT & E-Com
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
 
-**Databases & Tools**  
+**Languages, Databases & Tools**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
