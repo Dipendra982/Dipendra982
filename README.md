@@ -6,7 +6,7 @@
 <h1 align="center">Hi there, I'm Dipendra Kumar Sah 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Full-Stack+%26+Mobile+App+Developer;Flutter+%7C+Dart+%7C+Kotlin+%7C+React;Building+Scalable+APIs+with+NestJS+%26+Node.js;BSc+(Hons)+Computing+%40+Coventry+University" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Full-Stack+%26+Mobile+App+Developer;Python+%7C+Java+%7C+Flutter+%7C+Dart+%7C+Kotlin+%7C+React+%7C+JavaScript+%7C+HTML+%7C+CSS;Building+Scalable+APIs+with+NestJS+%26+Node.js;BSc+(Hons)+Computing+%40+Coventry+University" alt="Typing SVG" />
 </p>
 
 <!-- 2. SOCIAL & CONTACT BADGES -->
